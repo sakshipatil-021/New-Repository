@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shopping Cart</title>
+</head>
+
+<body style="
+margin:0;
+padding:0;
+font-family:Arial, Helvetica, sans-serif;
+background-image:url('https://www.shutterstock.com/shutterstock/videos/18573170/thumb/1.jpg?ip=x480');
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+">
+
+<div style="
+min-height:100vh;
+background:rgba(0,0,0,0.65);
+padding:40px;
+box-sizing:border-box;
+">
+
+<h1 style="
+color:white;
+text-align:center;
+font-size:45px;
+margin-bottom:10px;
+">
+🛒 My Shopping Cart
+</h1>
+
+<p style="
+color:antiquewhite;
+text-align:center;
+font-size:18px;
+margin-bottom:35px;
+">
+Review your selected products before placing the order.
+</p>
+
+<div style="
+width:90%;
+margin:auto;
+display:flex;
+gap:30px;
+align-items:flex-start;
+">
+
+    <!-- Cart Items -->
+    <div id="cartItems" style="
+    flex:3;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    min-height:500px;
+    ">
+    </div>
+
+    <!-- Order Summary -->
+    <div style="
+    flex:1;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    padding-bottom:35px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    ">
+
+        <h2 style="
+        text-align:center;
+        margin-top:0;
+        ">
+        Order Summary
+        </h2>
+
+        <hr>
+
+        <div style="
+        display:flex;
+        justify-content:space-between;
+        margin:18px 0;
+        font-size:18px;
+        ">
+            <span>Total Items</span>
+            <span id="totalItems">0</span>
+        </div>
+
+        <div style="
+        display:flex;
+        justify-content:space-between;
+        margin:18px 0;
+        font-size:18px;
+        ">
+            <span>SubTotal</span>
+            <span id="subTotal">₹0</span>
+        </div>
+
+        <div style="
+        display:flex;
+        justify-content:space-between;
+        margin:18px 0;
+        font-size:18px;
+        ">
+            <span>Delivery</span>
+            <span style="color:green;font-weight:bold;">FREE</span>
+        </div>
+
+        <hr>
+
+        <div style="
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        margin:25px 0;
+        font-size:24px;
+        font-weight:bold;
+        ">
+            <span>Total</span>
+            <span id="totalPrice">₹0</span>
+        </div>
+
+        <button
+        onclick="goBack()"
+        style="
+        width:100%;
+        padding:15px;
+        border:none;
+        border-radius:10px;
+        background:#28a745;
+        color:white;
+        font-size:18px;
+        cursor:pointer;
+        margin-top:20px;
+        ">
+        ⬅ Continue Shopping
+        </button>
+
+        <button
+        onclick="checkout()"
+        style="
+        width:100%;
+        padding:15px;
+        border:none;
+        border-radius:10px;
+        background:#d67d07;
+        color:white;
+        font-size:18px;
+        cursor:pointer;
+        margin-top:18px;
+        ">
+        Proceed to Checkout
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>
